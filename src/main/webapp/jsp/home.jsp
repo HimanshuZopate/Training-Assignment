@@ -69,7 +69,7 @@
         <button class="tab-btn" onclick="switchTab(event, 'tab4')">Entry Screen</button>
         <button class="tab-btn" onclick="switchTab(event, 'tab5')">Node Js(Preview and Print)</button>
         <button class="tab-btn" onclick="switchTab(event, 'tab6')">Excel upload and download</button>
-        <button class="tab-btn" onclick="switchTab(event, 'tab7')">Tab 7</button>
+        <button class="tab-btn" onclick="switchTab(event, 'tab7')">PDF Generation</button>
     </div>
 
     <!-- Tab 1 Content -->
